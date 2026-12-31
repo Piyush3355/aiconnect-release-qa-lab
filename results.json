@@ -1,0 +1,57 @@
+{
+  "sdk": "0.1.30",
+  "runtime": "v22.23.3",
+  "generatedAt": "2026-12-31T19:41:36.537Z",
+  "method": "Published SDK runConversation + deterministic provider; no live inference or account",
+  "results": [
+    {
+      "id": "R01",
+      "title": "Tool result is available to the next model turn",
+      "status": "PASS",
+      "evidence": "2 fixture cases delivered to turn 2; final answer retained.",
+      "ms": 12
+    },
+    {
+      "id": "R02",
+      "title": "Unknown tool does not execute",
+      "status": "PASS",
+      "evidence": "Tool error: this tool is not available",
+      "ms": 1
+    },
+    {
+      "id": "R03",
+      "title": "Tool exception is visible in conversation",
+      "status": "PASS",
+      "evidence": "Tool error: A non-empty query is required",
+      "ms": 2
+    },
+    {
+      "id": "R04",
+      "title": "Duplicate tool call ID is not executed twice",
+      "status": "PASS",
+      "evidence": "Two same-ID calls supplied; source invoked once.",
+      "ms": 1
+    },
+    {
+      "id": "R05",
+      "title": "Truncated tool call fails without execution",
+      "status": "PASS",
+      "evidence": "answer_interrupted; source invoked zero times.",
+      "ms": 1
+    },
+    {
+      "id": "R06",
+      "title": "Tool-call cap refuses extra execution",
+      "status": "PASS",
+      "evidence": "One result and one explicit tool error.",
+      "ms": 2
+    },
+    {
+      "id": "R07",
+      "title": "Empty successful search remains a valid result",
+      "status": "PASS",
+      "evidence": "Empty JSON array; no false error or invented case.",
+      "ms": 3
+    }
+  ]
+}
